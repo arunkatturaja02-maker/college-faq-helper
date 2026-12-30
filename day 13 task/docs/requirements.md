@@ -18,3 +18,13 @@
 
 Approved by: [Teacher/Team Name]
 Date: [Approval Date]
+Split the approved requirements below into four small units of work.
+
+For each unit give:
+1. Requirement IDs
+2. Build order
+3. How we will check it
+
+Do not write code. Wait for approval.
+
+[Paste docs/requirements.md here]
